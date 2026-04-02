@@ -1,0 +1,518 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.utama{
+    width: 100%;
+    height: 88vh;
+}
+.pertama{
+    width: 100%;
+    height: 12vh;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(205, 233, 250);
+}
+.icon{
+    width: 100%;
+    height: 12vh;
+    display: flex;
+    justify-content: none;
+}
+.luar{
+    width: 30%;
+    height: 12vh;
+}
+.bks-icon{
+    width: 50%;
+    height: 12vh;
+    display: flex;
+    justify-content: right;
+}
+.bks-icon img{
+    width: 35%;
+    height: 11vh;
+}
+.bks-icon p{
+    font-size: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(117, 175, 209);
+}
+.menu{
+    width: 25%;
+    height: 12vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.menu button{
+    width: 70px;
+    height: 4vh;
+    background-color: rgb(117, 175, 209);
+    color: white;
+    border-radius: 15px;
+    border: none;
+}
+.menu a{
+    color: rgb(93, 139, 165);
+    text-decoration: none;
+}
+.symbol{
+    width: 20%;
+    height: 12vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.symbol img{
+    width: 100%;
+    height: 3vh;
+}
+.moon{
+    width: 5%;
+    height: 12vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5%;
+}
+.moon img{
+    width: 100%;
+    height: 3vh;
+}
+.moon button{
+    width: 6%;
+    height: 3vh;
+    background-color: rgb(117, 175, 209);
+    border: none;
+    border-radius: 7px;
+}
+.search{
+    width: 5%;
+    height: 12vh;
+    display: flex;
+    align-items: center;
+}
+.bks-search{
+    width: 50%;
+    height: 5vh;
+    display: flex;
+    align-items: center;
+}
+.bks-search button{
+    width: 75%;
+    height: 30px;
+    border-radius: 25px;
+    border: none;
+    background-color: rgb(117, 175, 209);
+}
+.kotak1{
+    width: 100%;
+    height: 75vh;
+    display: flex;
+    justify-content: space-between;
+}
+.foto{
+    width: 50%;
+    height: 75vh;
+    display: flex;
+    justify-content: left;
+}
+.bks-foto{
+    width: 50%;
+    height: 75vh;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-foto img{
+    width: 100%;
+    height: 67vh;
+    border-radius: 10px;
+}
+.blog{
+    width: 50%;
+    height: 75vh;
+}
+.space{
+    width: 55%;
+    height: 18vh;
+}
+.welcome{
+    width: 59%;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+}
+.hani{
+    width: 50%;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+}
+.bio{
+    width: 85%;
+    height: 2vh;
+    color: gray;
+}
+.bio p{
+    display: flex;
+    justify-content: center;
+}
+.bio2{
+    width: 42%;
+    height: 2vh;
+    color: gray;
+}
+.bio2 p{
+    display: flex;
+    justify-content: center;
+}
+.know{
+    width: 35%;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+}
+.know button{
+    width: 70%;
+    height: 5vh;
+    border-radius: 25px;
+    background-color: rgb(117, 175, 209);
+    color: white;
+    border: none;
+    font-size: 17px;
+    font-weight: bold;
+}
+.featured{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    align-items: end;
+}
+.post{
+    width: 35%;
+    height: 4vh;
+}
+.post p{
+    font-size: 25px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+}
+.post1{
+    width: 100%;
+    height: 1000vh;
+    display: flex;
+    justify-content: space-around;
+}
+.bks-post1{
+    width: 50%;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+}
+.post3{
+    width: 90%;
+    height: 67vh;
+    border: 1px solid rgb(180, 180, 180);
+    display: flex;
+    justify-content: space-around;
+}
+.bks-post3{
+    width: 55%;
+    height: 65vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.foto1{
+    width: 90%;
+    height: 65vh;
+}
+.juhoon-bks{
+    width: 100%;
+    height: 28vh;
+    display: flex;
+    justify-content: center;
+}
+.juhoon{
+    width: 90%;
+    height: 27vh;
+    border-radius: 5px;
+    background-color: aquamarine;
+}
+.juhoon img{
+    width: 100%;
+    height: 27vh;
+    border-radius: 5px;
+}
+.bks-title{
+    width: 100%;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+}
+.title{
+    width: 90%;
+    height: 5vh;
+}
+.date{
+    width: 100%;
+    height: 5vh;
+    display: flex;
+    justify-content: space-between;
+}
+.tanggal{
+    width: 50%;
+    height: 4vh;
+    display: flex;
+}
+.user{
+    width: 15%;
+    height: 4vh;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+}
+.user img{
+    width: 57%;
+    height: 2vh;
+}
+.huruf{
+    width: 60%;
+    height: 4vh;
+    display: flex;
+    align-items: center;
+}
+.huruf p{
+    font-size: small;
+    color: gray;
+    font-weight: 500;
+}
+.yapping{
+    width: 100%;
+    height: 17vh;
+    display: flex;
+    justify-content: center;
+}
+.bks-yap{
+    width: 95%;
+    height: 15vh;
+}
+.bks-yap p{
+    color: grey;
+    font-size: 15px;
+}
+.read{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+}
+.bks-read{
+    width: 95%;
+    height: 10vh;
+}
+.bks-read button{
+    width: 35%;
+    height: 5vh;
+    border-radius: 25px;
+    color: rgb(117, 175, 209);;
+    border: 2px solid rgb(117, 175, 209);
+    background-color: white;
+    font-size: 17px;
+    font-weight: bold;
+}
+.option{
+    width: 45%;
+    height: 65vh;
+    overflow: scroll;
+    overflow-x: hidden;
+}
+.scroll{
+    width: 100%;
+    border: 1px solid rgb(180, 180, 180);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foto2{
+    width: 97%;
+    height: 15vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.thumbnail{
+    width: 25%;
+    height: 10vh;
+    border-radius: 3px;
+}
+.thumbnail img{
+    width: 100%;
+    height: 10vh;
+    border-radius: 5px;
+}
+.bks{
+    width: 75%;
+    height: 10vh;
+}
+.teext{
+    width: 97%;
+    height: 5vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bks-teext{
+    width: 97%;
+    height: 5vh;
+    display: flex;
+    align-items: center;    
+}
+.bks-teext p{
+    font-weight: bold;
+}
+.calendarfoto{
+    width: 100%;
+    height: 4vh;
+    display: flex;
+    justify-content: space-around;
+}
+.kalender{
+    width: 15%;
+    height: 4vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.kalender img{
+    width: 57%;
+    height: 2vh;
+}
+.tgl{
+    width: 80%;
+    height: 4vh;
+    display: flex;
+    align-items: center;
+}
+.tgl p{
+    font-size: medium;
+    font-weight: bold;
+    color: gray;
+}
+.bks-post2{
+    width: 40%;
+    height: 77vh;
+    display: flex;
+    align-items: center;
+}
+.icoon{
+    width: 50%;
+    height: 57vh;
+    border: 1px solid rgb(180, 180, 180);
+}
+.space2{
+    width: 100%;
+    height: 25vh;
+}
+.geeky1{
+    width: 100%;
+    height: 9vh;
+    display: flex;
+    justify-content: space-around;
+}
+.kucing{
+    width: 50%;
+    height: 8vh;
+    display: flex;
+    justify-content: right;
+}
+.logoo{
+    width: 50%;
+    height: 8vh;
+}
+.logoo img{
+    width: 100%;
+    height: 10vh;
+}
+.hanii{
+    width: 50%;
+    height: 8vh;
+    display: flex;
+    align-items: center;
+}
+.hanii p{
+    font-size: 35px;
+    color: rgb(117, 175, 209);
+
+}
+.yapp{
+    width: 100%;
+    height: 3vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-yapp{
+    width: 100%;
+    height: 2vh;
+    display: flex;
+    justify-content: center;
+} 
+.bks-yapp p{
+    color: gray;
+    font-size: 15px;
+}
+.hoam{
+    width: 100%;
+    height: 7vh;
+    display: flex;
+    justify-content: space-around;
+}
+.garis{
+    width: 15%;
+    height: 6vh;
+    color: rgb(117, 175, 209);
+    display: flex;
+    justify-content: right;
+    align-items: center;
+}
+.garis p{
+    color: rgb(117, 175, 209);
+}
+.gariss{
+    width: 15%;
+    height: 6vh;
+    color: rgb(117, 175, 209);
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+.gariss p{
+    color: rgb(117, 175, 209);
+}
+.symboll{
+    width: 100%;
+    height: 7vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.icoonn{
+    width: 90%;
+    height: 5vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.icoonn img{
+    width: 100%;
+    height: 2vh;
+}
